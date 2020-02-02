@@ -10,8 +10,8 @@ git checkout -b "브랜치명"
 
 **## branch에 푸쉬**
 git add .
-git push origin  "브랜치명"
 git commit -m "커밋설명"
+git push origin  "브랜치명"
 
 **## branch를 마스터에  merge**
 git checkout "작업 branch"
